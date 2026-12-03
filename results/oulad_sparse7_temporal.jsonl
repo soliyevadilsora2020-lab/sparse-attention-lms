@@ -1,0 +1,5 @@
+{"auc": 0.7115500743218135, "f1": 0.5542544886807181, "acc": 0.6737142857142857, "epochs": 20, "train_sec": 22.228060126999935, "run": 1, "variant": "sparse7", "protocol": "temporal"}
+{"auc": 0.7182172635637311, "f1": 0.5767263427109974, "acc": 0.6217142857142857, "epochs": 18, "train_sec": 19.437790030999963, "run": 2, "variant": "sparse7", "protocol": "temporal"}
+{"auc": 0.7227738294314381, "f1": 0.583969465648855, "acc": 0.6262857142857143, "epochs": 16, "train_sec": 15.164130279999995, "run": 3, "variant": "sparse7", "protocol": "temporal"}
+{"auc": 0.7130669941471572, "f1": 0.5797101449275363, "acc": 0.6188571428571429, "epochs": 12, "train_sec": 13.77091615300003, "run": 4, "variant": "sparse7", "protocol": "temporal"}
+{"auc": 0.715928093645485, "f1": 0.5729303547963206, "acc": 0.6285714285714286, "epochs": 11, "train_sec": 12.883930513999985, "run": 5, "variant": "sparse7", "protocol": "temporal"}
