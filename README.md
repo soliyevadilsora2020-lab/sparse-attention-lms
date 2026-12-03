@@ -19,7 +19,22 @@ The repository contains a heterogeneous Transformer in which the static features
 | `src/oulad_eval.py` | Quality on OULAD: 5-fold cross-validation and 2013J → 2014J temporal check |
 | `src/oulad_summary.py` | Means, standard deviations and paired t-tests for the OULAD results |
 | `src/make_figs.py` | Figure 1 and the summary of synthetic results |
-| `results/` | All result files (JSON / JSONL) used for the numbers in the article |
+| `src/synthetic_stats.py` | Welch and paired t-tests, full vs sparse (block 32), synthetic data |
+| `src/bench_oom_check.py` | Re-check at 4096 steps: records that the full-attention process is killed for lack of memory |
+| `results/` | All result files used for the numbers in the article (see below) |
+
+### Result files
+
+| File | Numbers in the article |
+|---|---|
+| `results_memory.json` | Table 1, Fig. 1 (memory and time; the full model at 4096 steps has no entry because its process was killed) |
+| `bench_4096_oom_check.json` | Independent re-check at 4096 steps: exit code −9 (killed, out of memory) for full attention; the sparse model completed. Peak memory differs slightly between runs (555 MB here, 615 MB in Table 1) |
+| `results_*.jsonl`, `summary.json` | Table 2 (synthetic data, five seeds per variant) |
+| `synthetic_stats.json` | Welch's t-test, p = 0.064 |
+| `test_equiv_output.txt` | Correctness checks of sparse attention (maximum difference 6·10⁻⁸) |
+| `oulad_prep_output.txt` | OULAD sample: 4529 enrolments, 994 excluded, 3535 kept, 1311 positives |
+| `oulad_*.jsonl`, `oulad_summary.json` | Table 3 (OULAD, cross-validation and 2013J → 2014J, paired t-tests) |
+| `fig1.jpg` | Figure 1 |
 
 ## Reproduce
 

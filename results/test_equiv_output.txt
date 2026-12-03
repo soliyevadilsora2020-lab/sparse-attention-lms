@@ -1,0 +1,3 @@
+max diff (b>=L): 5.960464477539063e-08
+token0 unchanged by far token: True
+global token sees far token: True

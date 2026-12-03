@@ -1,0 +1,3 @@
+enrolments 4529, kept 3535 (excluded unregistered before day 56: 994)
+positives 1311 (0.371); sequence (3535, 79, 11); activity types ['forumng', 'glossary', 'homepage', 'oucollaborate', 'oucontent', 'questionnaire', 'quiz', 'resource', 'sharedsubpage', 'subpage', 'url']
+students with no clicks in window: 111

@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-03",
+ "physical_memory_gb": 7.84,
+ "runs": [
+  {
+   "attn": "full",
+   "L": 4096,
+   "returncode": -9,
+   "stdout": "",
+   "stderr_tail": ""
+  },
+  {
+   "attn": "sparse",
+   "L": 4096,
+   "returncode": 0,
+   "stdout": "{\"attn\": \"sparse\", \"L\": 4096, \"B\": 8, \"block\": 32, \"mem_mb\": 555.109375, \"time_s\": 0.3204884520000064}",
+   "stderr_tail": ""
+  }
+ ]
+}
